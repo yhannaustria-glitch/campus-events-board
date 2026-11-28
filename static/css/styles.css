@@ -155,10 +155,12 @@ button {
 }
 
 /* TODO 2.3: add :hover and :disabled styles for button. */
-
+button:hover { background: #0b5d57; } 
+button:disabled { opacity: 0.6; cursor: not-allowed; }
 :focus-visible {
   outline: 3px solid var(--color-accent);
   outline-offset: 2px;
+  
 }
 
 .site-header :focus-visible {
