@@ -5,18 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Campus Events</title>
   <link rel="stylesheet" href="./css/styles.css">
-  <!-- TODO 3.1: add the module script tag: <script type="module" src="./js/main.js"></script> -->
+  <script type="module" src="./js/main.js"></script>
 </head>
-<footer class="site-footer"><p>Campus Events Board</p></footer>
 <body>
-  <!-- TODO 2.1: wrap the page in <header>, <main>, and <footer>. -->
   <header class="site-header">
     <h1>Campus Events</h1>
-    <label class="visually-hidden" for="search">Search events</label> 
+    <label class="visually-hidden" for="search">Search events</label>
     <input id="search" name="search" type="search" placeholder="Search by title or venue">
   </header>
 
-  <div class="layout">
+  <main class="layout">
     <div>
       <h2>Upcoming events</h2>
       <div id="event-list"></div>
@@ -29,19 +27,16 @@
 
       <label for="date">Date</label>
       <input id="date" name="date" type="date" required>
-      <label for="venue">Venue</label>
-      <input
-id="venue" name="venue" required minlength="2" maxlength="80">
-      <label
-for="description">Description</label>
-      <textarea id="description" name="description"
-maxlength="500" rows="3"></textarea>
 
-      <!-- TODO 2.1: add a Venue field and a Description field, each with a <label>. -->
+      <label for="venue">Venue</label>
+      <input id="venue" name="venue" required minlength="2" maxlength="80">
+      <label for="description">Description</label>
+      <textarea id="description" name="description" maxlength="500" rows="3"></textarea>
 
       <button type="submit">Add event</button>
       <p id="feedback" class="feedback" role="status" aria-live="polite"></p>
     </form>
-  </div>
+  </main>
+  <footer class="site-footer"><p>Campus Events Board</p></footer>
 </body>
 </html>
